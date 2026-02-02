@@ -1,0 +1,20 @@
+{
+  "name": "lukes-games",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Luke's Games - Personal game portfolio and arcade",
+  "scripts": {
+    "dev": "pnpm --filter @lukes-games/web dev",
+    "build": "pnpm --filter @lukes-games/web build",
+    "start": "pnpm --filter @lukes-games/web start",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r clean && rm -rf node_modules"
+  },
+  "keywords": ["games", "idle", "incremental", "portfolio"],
+  "author": "Luke",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
